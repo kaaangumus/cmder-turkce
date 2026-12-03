@@ -1,0 +1,11 @@
+# Kurulum/guncelleme kayitlari
+*-log.txt
+
+# Gecici dosyalar
+*.tmp
+*.writeprobe
+__pycache__/
+*.pyc
+
+# Uretim ciktilari (istenirse)
+/out/
